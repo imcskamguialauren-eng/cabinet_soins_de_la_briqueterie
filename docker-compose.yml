@@ -1,0 +1,10 @@
+services:
+  cabinet-frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cabinet-soins
+    restart: unless-stopped
+    ports:
+      # 8080, 8081, 8082 et 8084 sont déjà utilisés sur le VPS
+      - "127.0.0.1:8085:80"
